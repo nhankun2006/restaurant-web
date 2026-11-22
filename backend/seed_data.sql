@@ -35,12 +35,12 @@ ON CONFLICT (slug) DO UPDATE SET
 -- 1. Món gỏi
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi ngó sen tôm thịt', 'Ngó sen giòn ngọt kết hợp tôm sú và thịt ba chỉ tươi ngon.', 120000, '/images/food/khai_vi_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi sò huyết nấm tuyết', 'Sò huyết tươi béo ngậy trộn nấm tuyết giòn sần sật.', 140000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi sò huyết nấm tuyết', 'Sò huyết tươi béo ngậy trộn nấm tuyết giòn sần sật.', 140000, '/images/food/goi_so_huyet_nam_tuyet.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi củ hủ dừa tôm thịt', 'Củ hủ dừa Miền Tây ngọt mát trộn tôm thịt đậm đà.', 135000, '/images/food/khai_vi_2.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi xoài tôm thịt', 'Xoài keo bào sợi chua ngọt trộn tôm thịt thơm ngon.', 115000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bưởi hương dừa', 'Tép bưởi mọng nước kết hợp cơm dừa bào sợi thơm lừng.', 130000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi xoài tôm thịt', 'Xoài keo bào sợi chua ngọt trộn tôm thịt thơm ngon.', 115000, '/images/food/goi_xoai_tom_thit.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bưởi hương dừa', 'Tép bưởi mọng nước kết hợp cơm dừa bào sợi thơm lừng.', 130000, '/images/food/goi_buoi_huong_dua.png', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi lưỡi heo bao tử', 'Lưỡi heo và bao tử giòn ngon trộn nước mắm chua ngọt.', 125000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi mực', 'Mực tươi luộc tới giòn ngọt trộn rau răm hành tây.', 135000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi mực', 'Mực tươi luộc tới giòn ngọt trộn rau răm hành tây.', 135000, '/images/food/goi_muc.png', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi rong biển', 'Rong biển thanh mát trộn hải sản và sốt chua cay.', 120000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi lưỡi heo thập cẩm', 'Lưỡi heo giòn kết hợp rau củ bào sợi rưới sốt đậm đà.', 130000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bò sốt me', 'Bò tái mềm mọng rưới sốt me chua ngọt cay dịu.', 140000, NULL, true, true),

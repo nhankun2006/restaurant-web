@@ -201,6 +201,28 @@ The admin panel is an **internal management interface**. There is no link to it 
 
 ---
 
+## VPS Deployment & Image Sync
+
+The production backend runs on an Azure VPS (`~/restaurant/`) with `~/restaurant/backend/static/images` mounted into the container.
+
+1. **VPS Connection Info:** Stored locally in `backend/.local` (gitignored), containing `AZURE_VPS` and the SSH key path (`~/Downloads/restaurant_key.pem`).
+2. **Sync Food Images:**
+   - Local folder: `backend/static/images/food/`
+   - VPS folder: `~/restaurant/backend/static/images/food/` (singular `food`)
+   - Use `rsync` if installed on the VPS, or `scp -p` as a fallback:
+     ```bash
+     scp -p -i ~/Downloads/restaurant_key.pem ./backend/static/images/food/<new_image> azureuser@<AZURE_VPS>:~/restaurant/backend/static/images/food/
+     ```
+3. **Map Images in SQL:** Update the corresponding `menu_items` row in `backend/seed_data.sql` with `'/images/food/<filename>'`.
+4. **Upload & Inject SQL on VPS:**
+   ```bash
+   scp -p -i ~/Downloads/restaurant_key.pem ./backend/schema.sql ./backend/seed_data.sql azureuser@<AZURE_VPS>:~/restaurant/
+   ssh -i ~/Downloads/restaurant_key.pem azureuser@<AZURE_VPS> \
+     "psql postgresql://postgres:svcntt@127.0.0.1:5432/restaurant -v ON_ERROR_STOP=1 -f ~/restaurant/schema.sql -f ~/restaurant/seed_data.sql"
+   ```
+
+---
+
 ## License
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

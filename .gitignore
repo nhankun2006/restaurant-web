@@ -32,3 +32,4 @@ backend/static/*
 Thumbs.db
 .vscode/
 .idea/
+backend/.local
