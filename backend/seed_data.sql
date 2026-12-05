@@ -41,78 +41,78 @@ INSERT INTO menu_items (category_id, name, description, price, image_url, is_fea
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bưởi hương dừa', 'Tép bưởi mọng nước kết hợp cơm dừa bào sợi thơm lừng.', 130000, '/images/food/goi_buoi_huong_dua.png', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi lưỡi heo bao tử', 'Lưỡi heo và bao tử giòn ngon trộn nước mắm chua ngọt.', 125000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi mực', 'Mực tươi luộc tới giòn ngọt trộn rau răm hành tây.', 135000, '/images/food/goi_muc.png', false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi rong biển', 'Rong biển thanh mát trộn hải sản và sốt chua cay.', 120000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi lưỡi heo thập cẩm', 'Lưỡi heo giòn kết hợp rau củ bào sợi rưới sốt đậm đà.', 130000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bò sốt me', 'Bò tái mềm mọng rưới sốt me chua ngọt cay dịu.', 140000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi ngó sen gà xé', 'Thịt gà ta xé phay trộn ngó sen tươi giòn.', 125000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi tiến vua gà xé', 'Rau tiến vua giòn sần sật kết hợp gà xé phay bóp rau răm.', 135000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi mực chua cay kiểu Thái', 'Mực tươi trộn sốt Thái chua cay đậm vị.', 145000, NULL, true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi rong biển', 'Rong biển thanh mát trộn hải sản và sốt chua cay.', 120000, '/images/food/goi_rong_bien.png', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi lưỡi heo thập cẩm', 'Lưỡi heo giòn kết hợp rau củ bào sợi rưới sốt đậm đà.', 130000, '/images/food/goi_luoi_heo_thap_cam.png', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bò sốt me', 'Bò tái mềm mọng rưới sốt me chua ngọt cay dịu.', 140000, '/images/food/goi_bo_sot_me.png', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi ngó sen gà xé', 'Thịt gà ta xé phay trộn ngó sen tươi giòn.', 125000, '/images/food/goi_ngo_sen_ga_xe.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi tiến vua gà xé', 'Rau tiến vua giòn sần sật kết hợp gà xé phay bóp rau răm.', 135000, '/images/food/goi_tien_vua_ga_xe.png', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi mực chua cay kiểu Thái', 'Mực tươi trộn sốt Thái chua cay đậm vị.', 145000, '/images/food/goi_muc_chua_cay_kieu_thai.jpg', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bò tôm kiểu Thái', 'Thịt bò tái ngọt kết hợp tôm tươi và sốt chanh sa tế Thái.', 150000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bồn bồn tôm thịt', 'Đặc sản bồn bồn Miền Tây giòn xốp trộn tôm thịt.', 130000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-goi'), 'Gỏi bồn bồn tôm thịt', 'Đặc sản bồn bồn Miền Tây giòn xốp trộn tôm thịt.', 130000, '/images/food/goi_bon_bon_tom_thit.png', false, true);
 
 -- 2. Các món súp
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp cua nấm gà', 'Thịt cua tươi kết hợp nấm hương và gà xé sánh mịn.', 45000, '/images/food/sup_1.png', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp tôm cua', 'Súp đậm đà vị ngọt từ tôm và cua biển tươi.', 50000, '/images/food/sup_2.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp gà nấm hương', 'Gà ta hầm nấm hương thơm lừng thanh vị.', 40000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp cua nấm linh chi', 'Cua tươi kết hợp nấm linh chi bổ dưỡng.', 55000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp cua nấm tuyết', 'Thịt cua kết hợp nấm tuyết giòn thanh.', 48000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp lươn', 'Súp lươn Nghệ An đậm đà bổ dưỡng.', 55000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp gà nấm hương', 'Gà ta hầm nấm hương thơm lừng thanh vị.', 40000, '/images/food/sup_ga_nam_huong.png', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp cua nấm linh chi', 'Cua tươi kết hợp nấm linh chi bổ dưỡng.', 55000, '/images/food/sup_cua_nam_linh_chi.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp cua nấm tuyết', 'Thịt cua kết hợp nấm tuyết giòn thanh.', 48000, '/images/food/sup_cua_nam_tuyet.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-sup'), 'Súp lươn', 'Súp lươn Nghệ An đậm đà bổ dưỡng.', 55000, '/images/food/sup_luon.jpg', false, true);
 
 -- 3. Các món gà
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp lá chanh', 'Gà ta thả vườn hấp lá chanh thơm lừng da giòn.', 280000, '/images/food/ga_hap_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp cải bẹ', 'Gà hấp cùng cải bẹ xanh vị đắng nhẹ thanh mát.', 280000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp cải bẹ', 'Gà hấp cùng cải bẹ xanh vị đắng nhẹ thanh mát.', 280000, '/images/food/ga_hap_cai_be.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà bó xôi', 'Gà nguyên con bọc xôi chiên phồng da giòn rụm.', 350000, '/images/food/ga_bo_xoi.jpg', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp nấm', 'Gà hấp các loại nấm quý ngọt vị.', 290000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp hành', 'Gà ta hấp hành củ ngọt ngào béo ngậy.', 280000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp nấm', 'Gà hấp các loại nấm quý ngọt vị.', 290000, '/images/food/ga_hap_nam.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà hấp hành', 'Gà ta hấp hành củ ngọt ngào béo ngậy.', 280000, '/images/food/ga_hap_hanh.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà rang me', 'Thịt gà giòn rụm sốt me chua ngọt.', 250000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà xào sa tế', 'Thịt gà xào sa tế cay nồng đưa cơm.', 220000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà xào sả ớt', 'Gà xào sả ớt thơm cay chuẩn vị Việt.', 220000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà chiên nước mắm', 'Gà chiên giòn áo lớp nước mắm tỏi ớt đậm đà.', 240000, '/images/food/ga_hap_2.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà rang muối', 'Gà chiên giòn xóc muối hột và sả chiên.', 250000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà nấu nho', 'Gà hầm nho tươi sốt béo ngậy ăn kèm bánh mì.', 290000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gỏi gà rau răm', 'Gà xé phay bóp rau răm chanh tỏi ớt.', 240000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Cà ri gà bánh mì', 'Cà ri gà nước cốt dừa béo lỏng dùng kèm bánh mì nóng.', 260000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà xào sả ớt', 'Gà xào sả ớt thơm cay chuẩn vị Việt.', 220000, '/images/food/ga_xao_sa_ot.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà chiên nước mắm', 'Gà chiên giòn áo lớp nước mắm tỏi ớt đậm đà.', 240000, '/images/food/ga_chien_nuoc_mam.png', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà rang muối', 'Gà chiên giòn xóc muối hột và sả chiên.', 250000, '/images/food/ga_rang_muoi.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà nấu nho', 'Gà hầm nho tươi sốt béo ngậy ăn kèm bánh mì.', 290000, '/images/food/ga_nau_nho.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gỏi gà rau răm', 'Gà xé phay bóp rau răm chanh tỏi ớt.', 240000, '/images/food/goi_ga_rau_ram.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Cà ri gà bánh mì', 'Cà ri gà nước cốt dừa béo lỏng dùng kèm bánh mì nóng.', 260000, '/images/food/ca_ri_ga_banh_mi.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà la-gu bánh mì', 'Gà la-gu củ quả khoai tây ăn cùng bánh mì giòn.', 260000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà tiềm thuốc Bắc', 'Gà ác/gà ta tiềm thuốc Bắc bổ dưỡng hồi phục sức khỏe.', 320000, NULL, true, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-ga'), 'Gà tiềm thuốc Bắc', 'Gà ác/gà ta tiềm thuốc Bắc bổ dưỡng hồi phục sức khỏe.', 320000, '/images/food/ga_tiem_thuoc_bac.jpg', true, true);
 
 -- 4. Các món chim
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-chim'), 'Bồ câu tần hạt sen', 'Chim bồ câu hầm hạt sen táo đỏ bổ dưỡng.', 180000, '/images/food/chim_cau_1.png', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-chim'), 'Xôi hạt sen chim câu', 'Xôi dẻo thơm ăn kèm thịt chim câu xào đậm đà.', 220000, '/images/food/chim_cau_2.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-chim'), 'Cháo chim câu hạt sen', 'Cháo bồ câu sánh mịn hầm hạt sen thơm ngon.', 170000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-chim'), 'Cháo chim câu hạt sen', 'Cháo bồ câu sánh mịn hầm hạt sen thơm ngon.', 170000, '/images/food/chao_chim_cau_hat_sen.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-chim'), 'Chim câu quay bánh bao', 'Chim câu quay da giòn rụm dùng kèm bánh bao chiên.', 200000, NULL, false, true);
 
 -- 5. Các món vịt
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt nướng Vân Đình', 'Vịt nướng than hoa thơm lừng gia vị chuẩn Vân Đình.', 280000, '/images/food/vit_nuong_van_dinh.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt nấu chao', 'Vịt nấu chao môn đậm đà béo ngậy Miền Tây.', 320000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt tiềm mì', 'Vịt tiềm nấm thảo mộc ăn cùng mì trứng.', 160000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt tiềm bát trân', 'Vịt tiềm 8 vị thảo mộc thuốc Bắc bổ dưỡng.', 350000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt nấu chao', 'Vịt nấu chao môn đậm đà béo ngậy Miền Tây.', 320000, '/images/food/vit_nau_chao.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt tiềm mì', 'Vịt tiềm nấm thảo mộc ăn cùng mì trứng.', 160000, '/images/food/vit_tiem_mi.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-vit'), 'Vịt tiềm bát trân', 'Vịt tiềm 8 vị thảo mộc thuốc Bắc bổ dưỡng.', 350000, '/images/food/vit_tiem_bat_tran.jpg', false, true);
 
 -- 6. Các món bò
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
-    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò né', 'Bò né chảo nóng bơ tỏi áp chảo xèo xèo.', 150000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò né', 'Bò né chảo nóng bơ tỏi áp chảo xèo xèo.', 150000, '/images/food/bo_ne.png', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò nấu rượu vang - Bánh mì', 'Bò hầm rượu vang đỏ Pháp sốt sánh mịn kèm bánh mì.', 220000, NULL, true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò hầm tiêu xanh - Bánh mì', 'Bò hầm tiêu xanh Phú Quốc cay nồng đưa vị.', 210000, NULL, true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò nấu la-gu - Bánh mì', 'Bò la-gu khoai tây cà rốt đậm đà.', 200000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò nấu cà ri - Bánh mì', 'Cà ri bò nước cốt dừa thơm béo.', 200000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò lúc lắc khoai tây chiên', 'Bò xào lúc lắc mộng nước kèm khoai tây chiên giòn.', 180000, NULL, true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò nấu cà ri - Bánh mì', 'Cà ri bò nước cốt dừa thơm béo.', 200000, '/images/food/bo_nau_ca_ri_banh_mi.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò lúc lắc khoai tây chiên', 'Bò xào lúc lắc mộng nước kèm khoai tây chiên giòn.', 180000, '/images/food/bo_luc_lac_khoai_tay_chien.jpg', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò Tây Ban Nha', 'Bò nướng gia vị Tây Ban Nha sốt cay béo.', 240000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò tơ tái mè', 'Bò tơ tái mềm trộn mè rang thơm phức.', 170000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò bóp thấu', 'Bò bóp thấu khế chua chuối chát vị truyền thống.', 160000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-bo'), 'Bò bóp thấu', 'Bò bóp thấu khế chua chuối chát vị truyền thống.', 160000, '/images/food/bo_bop_thau.jpg', false, true);
 
 -- 7. Các món cá
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
-    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chép om dưa', 'Cá chép om dưa chua thì là đậm vị Bắc.', 260000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá om riềng mẻ', 'Cá tươi om riềng mẻ thơm nồng.', 250000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chép om dưa', 'Cá chép om dưa chua thì là đậm vị Bắc.', 260000, '/images/food/ca_chep_om_dua.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá om riềng mẻ', 'Cá tươi om riềng mẻ thơm nồng.', 250000, '/images/food/ca_om_rieng_me.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm lăn bột chiên giòn', 'Cá chẽm phi lê chiên giòn sốt chấm bơ tỏi.', 280000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm hấp Hồng Kông', 'Cá chẽm hấp nước tương Hồng Kông hành xé.', 320000, NULL, true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm hấp Hồng Kông', 'Cá chẽm hấp nước tương Hồng Kông hành xé.', 320000, '/images/food/ca_chem_hap_hong_kong.jpg', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm hấp kiểu kỳ lân', 'Cá chẽm hấp nấm đông cô nấm mèo và thịt nướng.', 330000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm hấp tàu xì', 'Cá chẽm hấp sốt tàu xì đậm đà thơm phức.', 320000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá lóc hấp bầu', 'Cá lóc nguyên con hấp trái bầu ngọt mát.', 240000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá trứng chiên giòn', 'Cá trứng Nauy chiên giòn rụm chấm mắm me.', 140000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá lóc hấp bầu', 'Cá lóc nguyên con hấp trái bầu ngọt mát.', 240000, '/images/food/ca_loc_hap_bau.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá trứng chiên giòn', 'Cá trứng Nauy chiên giòn rụm chấm mắm me.', 140000, '/images/food/ca_trung_chien_gion.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Phi lê cá sốt cam', 'Phi lê cá áp chảo sốt cam tươi thanh dịu.', 220000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Phi lê cá chiên sốt chua ngọt', 'Cá chiên xù sốt chua ngọt rau củ.', 200000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-ca'), 'Cá chẽm sốt cam', 'Cá chẽm nguyên con rưới sốt cam ngọt mát.', 300000, '/images/food/ca_chem_sot_cam.png', true, true),
@@ -121,17 +121,17 @@ INSERT INTO menu_items (category_id, name, description, price, image_url, is_fea
 -- 8. Các món mực
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực hấp hành', 'Mực ống giòn ngọt hấp hành gừng thơm lừng.', 190000, '/images/food/muc_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực xào nấm hương', 'Mực xào nấm hương và rau củ tươi.', 180000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực xào nấm hương', 'Mực xào nấm hương và rau củ tươi.', 180000, '/images/food/muc_xao_nam_huong.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực xào thơm', 'Mực xào dứa chua ngọt giòn sần sật.', 180000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực xào sa tế', 'Mực tươi xào sa tế ớt chuông cay đậm.', 190000, '/images/food/muc_2.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực chiên giòn', 'Mực tẩm bột chiên giòn chấm sốt mayonnaise.', 185000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-muc'), 'Mực chiên giòn', 'Mực tẩm bột chiên giòn chấm sốt mayonnaise.', 185000, '/images/food/muc_chien_gion.jpg', false, true);
 
 -- 9. Các món heo
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo quay & bánh bao chiên', 'Heo quay giòn da quét mật ong được chặt nhỏ ăn kèm với bánh bao chiên kiểu Trung Hoa.', 210000, '/images/food/heo_quay_&_banh_bao_chien.jpg', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng hấp tía tô', 'Heo rừng thái mỏng hấp lá tía tô chấm mắm tôm/chao.', 210000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng xào lăn', 'Heo rừng xào lăn nước cốt dừa sả ớt.', 210000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng xào sa tế', 'Heo rừng xào sa tế cay thơm nồng.', 200000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng hấp tía tô', 'Heo rừng thái mỏng hấp lá tía tô chấm mắm tôm/chao.', 210000, '/images/food/heo_rung_hap_tia_to.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng xào lăn', 'Heo rừng xào lăn nước cốt dừa sả ớt.', 210000, '/images/food/heo_rung_xao_lan.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng xào sa tế', 'Heo rừng xào sa tế cay thơm nồng.', 200000, '/images/food/heo_rung_xao_sa_te.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Heo rừng nấu giả cầy', 'Heo rừng nấu riềng sả mẻ chuẩn vị miền Bắc.', 220000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Sườn non sốt chua cay', 'Sườn non chiên sốt chua cay đậm đà.', 180000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-heo'), 'Sườn non nấu lagu – Bánh mì', 'Sườn heo hầm lagu rau củ bánh mì giòn.', 190000, NULL, false, true),
@@ -141,35 +141,35 @@ INSERT INTO menu_items (category_id, name, description, price, image_url, is_fea
 -- 10. Các món lẩu
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu Thái chua cay', 'Lẩu Thái nước dùng chua cay đậm đà hải sản tôm mực.', 350000, '/images/food/lau_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu hải sản', 'Lẩu hải sản thập cẩm tôm, mực, cá, nghêu.', 380000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá bớp', 'Lẩu cá bớp lá giang chua ngọt thanh mát.', 360000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá lăng', 'Lẩu cá lăng măng chua thơm ngon đặc sắc.', 360000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá tầm', 'Lẩu cá tầm sụn giòn ngọt nước dùng măng chua.', 450000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cua đồng', 'Lẩu cua đồng riêu béo ngậy kèm bắp bò và mồng tơi.', 320000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu hải sản', 'Lẩu hải sản thập cẩm tôm, mực, cá, nghêu.', 380000, '/images/food/lau_hai_san.webp', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá bớp', 'Lẩu cá bớp lá giang chua ngọt thanh mát.', 360000, '/images/food/lau_ca_bop.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá lăng', 'Lẩu cá lăng măng chua thơm ngon đặc sắc.', 360000, '/images/food/lau_ca_lang.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá tầm', 'Lẩu cá tầm sụn giòn ngọt nước dùng măng chua.', 450000, '/images/food/lau_ca_tam.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cua đồng', 'Lẩu cua đồng riêu béo ngậy kèm bắp bò và mồng tơi.', 320000, '/images/food/lau_cua_dong.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu ba ba', 'Lẩu ba ba chuối đậu thuốc Bắc bổ dưỡng.', 550000, NULL, true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá mú rau ngót', 'Lẩu cá mú tươi ngọt kết hợp rau ngót thanh nhiệt.', 420000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá thác lác', 'Lẩu chả cá thác lác khổ qua đậm đà thanh mát.', 320000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu nấm hải sản', 'Lẩu nấm tổng hợp ngọt thanh kèm hải sản.', 380000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá thác lác', 'Lẩu chả cá thác lác khổ qua đậm đà thanh mát.', 320000, '/images/food/lau_ca_thac_lac.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu nấm hải sản', 'Lẩu nấm tổng hợp ngọt thanh kèm hải sản.', 380000, '/images/food/lau_nam_hai_san.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá chép nấu riêu', 'Lẩu cá chép riêu cua dưa chua đậm đà.', 320000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu dê', 'Lẩu thịt dê tươi hầm thuốc Bắc ăn kèm mì rau.', 390000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá chép giòn', 'Lẩu cá chép giòn ngọt sần sật măng chua.', 380000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu dê', 'Lẩu thịt dê tươi hầm thuốc Bắc ăn kèm mì rau.', 390000, '/images/food/lau_de.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-lau'), 'Lẩu cá chép giòn', 'Lẩu cá chép giòn ngọt sần sật măng chua.', 380000, '/images/food/lau_ca_chep_gion.jpg', false, true);
 
 -- 11. Các món hải sâm
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
-    ((SELECT id FROM categories WHERE slug = 'mon-hai-sam'), 'Hải sâm xào đông cô', 'Hải sâm xào nấm đông cô sốt dầu hàu đậm đà.', 350000, NULL, true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-hai-sam'), 'Hải sâm xào đông cô', 'Hải sâm xào nấm đông cô sốt dầu hàu đậm đà.', 350000, '/images/food/hai_sam_xao_dong_co.jpg', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-hai-sam'), 'Hải sâm gân nai xào đông cô', 'Hải sâm kết hợp gân nai dẻo quánh xào nấm.', 420000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-hai-sam'), 'Hải sâm bào ngư xào đông cô', 'Hải sâm và bào ngư tươi xào nấm đông cô thượng hạng.', 550000, NULL, true, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-hai-sam'), 'Hải sâm bào ngư xào đông cô', 'Hải sâm và bào ngư tươi xào nấm đông cô thượng hạng.', 550000, '/images/food/hai_sam_bao_ngu_xao_dong_co.jpg', true, true);
 
 -- 12. Các món cua
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua lột chiên bơ', 'Cua lột chiên bơ tỏi giòn tan béo ngậy.', 280000, '/images/food/cua_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua rang me', 'Cua biển tươi sốt me chua ngọt đậm vị.', 350000, NULL, true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua rang me', 'Cua biển tươi sốt me chua ngọt đậm vị.', 350000, '/images/food/cua_rang_me.jpg', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua thịt rang muối Hương Cảng', 'Cua thịt xóc muối tỏi ớt giòn rụm.', 360000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua hấp gừng', 'Cua hấp gừng sả giữ trọn vị ngọt tự nhiên.', 340000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-cua'), 'Cua hấp gừng', 'Cua hấp gừng sả giữ trọn vị ngọt tự nhiên.', 340000, '/images/food/cua_hap_gung.jpg', false, true);
 
 -- 13. Các món chân giò
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
-    ((SELECT id FROM categories WHERE slug = 'mon-chan-gio'), 'Giò heo giả cầy', 'Giò heo nấu riềng mẻ sả ướp đậm đà chuẩn Bắc.', 220000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-chan-gio'), 'Giò heo giả cầy', 'Giò heo nấu riềng mẻ sả ướp đậm đà chuẩn Bắc.', 220000, '/images/food/gio_heo_gia_cay.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-chan-gio'), 'Giò heo hầm thuốc Bắc', 'Giò heo hầm mềm với táo đỏ hạt sen bổ dưỡng.', 250000, '/images/food/chan_gio_2.png', true, true),
     ((SELECT id FROM categories WHERE slug = 'mon-chan-gio'), 'Giò heo um dưa cải', 'Giò heo um dưa chua đậm đà hao cơm.', 220000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-chan-gio'), 'Giò heo chiên giòn', 'Giò heo chiên da giòn rụm chấm nước mắm chua ngọt.', 260000, '/images/food/chan_gio_1.png', true, true);
@@ -182,31 +182,31 @@ INSERT INTO menu_items (category_id, name, description, price, image_url, is_fea
 
 -- 15. Các món dê, thỏ và nai
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê hấp tía tô', 'Thịt dê tươi hấp lá tía tô thơm phức chấm chao.', 220000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê xào lăn', 'Thịt dê xào lăn nước cốt dừa hành tây.', 220000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê nhúng mẻ', 'Dê thái mỏng nhúng mẻ chua ngọt dịu.', 230000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê tái chanh', 'Thịt dê tái chanh trộn sả vừng thơm giòn.', 210000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê tái riềng', 'Dê tái trộn riềng giã nồng vị béo.', 210000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê hấp tía tô', 'Thịt dê tươi hấp lá tía tô thơm phức chấm chao.', 220000, '/images/food/de_hap_tia_to.png', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê xào lăn', 'Thịt dê xào lăn nước cốt dừa hành tây.', 220000, '/images/food/de_xao_lan.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê nhúng mẻ', 'Dê thái mỏng nhúng mẻ chua ngọt dịu.', 230000, '/images/food/de_nhung_me.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê tái chanh', 'Thịt dê tái chanh trộn sả vừng thơm giòn.', 210000, '/images/food/de_tai_chanh.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Dê tái riềng', 'Dê tái trộn riềng giã nồng vị béo.', 210000, '/images/food/de_tai_rieng.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ né bánh đa', 'Thịt thỏ né chảo nóng dùng kèm bánh đa giòn.', 210000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ tái riềng mè', 'Thịt thỏ tái riềng rắc mè rang thơm phức.', 200000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ xào lăn', 'Thịt thỏ xào lăn đậm đà gia vị.', 210000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ xào lăn', 'Thịt thỏ xào lăn đậm đà gia vị.', 210000, '/images/food/tho_xao_lan.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ cà ri – Bánh mì', 'Thỏ nấu cà ri cốt dừa béo ngậy kèm bánh mì.', 220000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ chiên giòn', 'Thịt thỏ tẩm bột chiên giòn rụm.', 200000, NULL, false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ chiên giòn', 'Thịt thỏ tẩm bột chiên giòn rụm.', 200000, '/images/food/tho_chien_gion.jpg', false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Thỏ tẩm mè chiên giòn', 'Thịt thỏ tẩm mè chiên thơm béo.', 210000, NULL, false, true),
     ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Nai né bánh đa', 'Thịt nai né chảo bơ sả ăn cùng bánh đa.', 220000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Nai xào lăn', 'Thịt nai săn chắc xào lăn nước cốt dừa.', 220000, NULL, false, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-de-tho-nai'), 'Nai xào lăn', 'Thịt nai săn chắc xào lăn nước cốt dừa.', 220000, '/images/food/nai_xao_lan.jpg', false, true);
 
 -- 16. Các món tôm
 INSERT INTO menu_items (category_id, name, description, price, image_url, is_featured, is_available) VALUES
     ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm ủ muối', 'Tôm sú ủ muối hột giòn ngọt đậm đà.', 220000, '/images/food/tom_rang_1.png', true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm rang muối', 'Tôm rang muối Hồng Kông giòn rụm.', 220000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm hấp bia', 'Tôm tươi hấp bia sả thơm ngọt tự nhiên.', 210000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm hấp nước dừa', 'Tôm hấp nước dừa xiêm béo ngọt.', 220000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm rang me', 'Tôm rang sốt me chua ngọt cay dịu.', 210000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm cháy tỏi', 'Tôm chiên cháy tỏi phi thơm lừng.', 230000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm nướng muối ớt', 'Tôm nướng sa tế muối ớt đậm đà cay nồng.', 230000, NULL, true, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm chiên giòn', 'Tôm tẩm bột xù chiên giòn chấm mayonnaise.', 200000, NULL, false, true),
-    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm tái Thái', 'Tôm sú tươi tái chanh sốt Thái chua cay bùng vị.', 240000, NULL, true, true);
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm rang muối', 'Tôm rang muối Hồng Kông giòn rụm.', 220000, '/images/food/tom_rang_muoi.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm hấp bia', 'Tôm tươi hấp bia sả thơm ngọt tự nhiên.', 210000, '/images/food/tom_hap_bia.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm hấp nước dừa', 'Tôm hấp nước dừa xiêm béo ngọt.', 220000, '/images/food/tom_hap_nuoc_dua.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm rang me', 'Tôm rang sốt me chua ngọt cay dịu.', 210000, '/images/food/tom_rang_me.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm cháy tỏi', 'Tôm chiên cháy tỏi phi thơm lừng.', 230000, '/images/food/tom_chay_toi.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm nướng muối ớt', 'Tôm nướng sa tế muối ớt đậm đà cay nồng.', 230000, '/images/food/tom_nuong_muoi_ot.jpg', true, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm chiên giòn', 'Tôm tẩm bột xù chiên giòn chấm mayonnaise.', 200000, '/images/food/tom_chien_gion.jpg', false, true),
+    ((SELECT id FROM categories WHERE slug = 'mon-tom'), 'Tôm tái Thái', 'Tôm sú tươi tái chanh sốt Thái chua cay bùng vị.', 240000, '/images/food/tom_tai_thai.jpg', true, true);
 
 -- ============================================
 -- 4. Insert Combo Menus & Combo Menu Items
